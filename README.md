@@ -1,3 +1,11 @@
+Hi there 👋 I'm Sravya! 
+
+🎓 First-year BTech Artificial Intelligence Student at College of Engineering Trikaripur.
+
+👩‍💻 About Me 🌱 Currently learning Python. 🤖 Interested in Artificial Intelligence and Machine Learning. 💡 Exploring programming and new technologies. 🚀 Building my technical skills step by step. 🎯 My Goals Improve my programming skills. Learn AI and Machine Learning. Build practical projects. Grow as a technology enthusiast. 🛠️ Currently Learning Python Mathematics Programming Fundamentals 
+
+Always learning, always growing! 🌱
+
 ## Hi there 👋
 
 <!--
